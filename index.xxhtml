@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Khane ka Menu</title>
+</head>
+<body>
+    <h1>Aaj Ka Khana</h1>
+    
+    <h2>Nashta:</h2>
+    <p>- Chai aur Biscuit</p>
+    <p>- Paratha</p>
+    
+    <h2>Khana:</h2>
+    <p>- Roti</p>
+    <p>- Sabzi</p>
+    <p>- Daal</p>
+    <p>- Chawal</p>
+    
+    <p><b>Note:</b> Khana 1 baje tak ready hoga.</p>
+</body>
+</html>
